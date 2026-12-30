@@ -1,2 +1,3 @@
 18:43:54: Key.end
 18:43:54: Key.delete
+18:43:58: Key.delete
